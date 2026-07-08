@@ -1,0 +1,213 @@
+[
+  {
+    "scenario": "Create valid education record",
+    "UniversityName": "University of Auckland",
+    "Country": "New Zealand",
+    "Title": "B.A",
+    "Degree": "Economics",
+    "GraduationYear": "2020"
+  },
+  {
+    "scenario": "Create invalid education record",
+    "UniversityName": "1234@345",
+    "Country": "New Zealand",
+    "Title": "B.A",
+    "Degree": "xyze",
+    "GraduationYear": "2020"
+  },
+  {
+    "scenario": "Create education record with empty university name",
+     "UniversityName": "",
+     "Country": "New Zealand",
+     "Title": "B.A",
+     "Degree": "Economics",
+     "GraduationYear": "2020"
+  },
+  {
+    "scenario": "Create education record with empty country name",
+     "UniversityName": "University of Auckland",
+     "Country": "",
+     "Title": "B.A",
+     "Degree": "Economics",
+     "GraduationYear": "2020"
+   },
+  {
+    "scenario": "Create education record with empty title",
+     "UniversityName": "University of Auckland",
+     "Country": "New Zealand",
+     "Title": "",
+     "Degree": "Economics",
+      "GraduationYear": "2020"
+  },
+  {
+    "scenario": "Create education record with empty degree",
+     "UniversityName": "University of Auckland",
+     "Country": "New Zealand",
+     "Title": "B.A",
+     "Degree": "",
+     "GraduationYear": "2020"
+  },
+  {
+    "scenario": "Create education record with empty year of graduation",
+    "UniversityName": "University of Auckland",
+    "Country": "New Zealand",
+    "Title": "B.A",
+    "Degree": "Economics",
+    "GraduationYear": ""
+ },
+  {
+    "scenario": "Edit education record with valid data",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+         
+      "editData": {
+        "UniversityName": "Eastern Institute of Technology",
+        "Country": "New Zealand",
+        "Title": "B.Sc",
+        "Degree": "Biotechnology",
+        "GraduationYear": "2023"
+      }
+   },
+  {
+    "scenario": "Edit education record with invalid data",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+
+    "editData": {
+      "UniversityName": "1234@345",
+      "Country": "New Zealand",
+      "Title": "B.Sc",
+      "Degree": "xyze",
+      "GraduationYear": "2023"
+    }    
+  },
+  {
+    "scenario": "Edit education record with blank university name",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+    "editData": {
+      "UniversityName": "",
+      "Country": "New Zealand",
+      "Title": "B.Sc",
+      "Degree": "Biotechnology",
+      "GraduationYear": "2023"
+    }
+    },
+  {
+    "scenario": "Edit education record with blank country name",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+    "editData": {
+      "UniversityName": "Eastern Institute of Technology",
+      "Country": "Country of College/University",
+      "Title": "B.Sc",
+      "Degree": "Biotechnology",
+      "GraduationYear": "2023"
+    }
+  },
+  {
+    "scenario": "Edit education record with blank title",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+    "editData": {
+      "UniversityName": "Eastern Institute of Technology",
+      "Country": "New Zealand",
+      "Title": "Title",
+      "Degree": "Biotechnology",
+      "GraduationYear": "2023"
+    }
+  },
+  
+  {
+    "scenario": "Edit education record with blank degree",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+    "editData": {
+      "UniversityName": "Eastern Institute of Technology",
+      "Country": "New Zealand",
+      "Title": "B.SC",
+      "Degree": "",
+      "GraduationYear": "2023"
+    }
+  },
+  {
+    "scenario": "Edit education record with blank year of graduation",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+    "editData": {
+      "UniversityName": "Eastern Institute of Technology",
+      "Country": "New Zealand",
+      "Title": "B.SC",
+      "Degree": "Biotechnology",
+      "GraduationYear": "Year of graduation"
+    }
+  },
+  {
+    "scenario": "Create duplicate education record",
+    "UniversityName": "Eastern Institute of Technology",
+    "Country": "New Zealand",
+    "Title": "B.SC",
+    "Degree": "Biotechnology",
+    "GraduationYear": "2023"
+  },
+  {
+    "scenario": "Cancel changes to existing education record",
+    "createData": {
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    },
+    "editData": {
+      "UniversityName": "Eastern Institute of Technology",
+      "Country": "Country of College/University",
+      "Title": "B.Sc",
+      "Degree": "Biotechnology",
+      "GraduationYear": "2023"
+    }
+  },
+  {
+    "scenario": "Delete education record",
+      "UniversityName": "University of Auckland",
+      "Country": "New Zealand",
+      "Title": "B.A",
+      "Degree": "Economics",
+      "GraduationYear": "2020"
+    }
+  ]

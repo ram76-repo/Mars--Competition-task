@@ -1,0 +1,25 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Test Results
+TestResults/
+
+# Rider
+.idea/
+
+# ReSharper
+_ReSharper*/
+
+# NuGet packages
+packages/
+
+# Extent Reports (optional)
+Reports/
