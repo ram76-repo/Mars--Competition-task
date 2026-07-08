@@ -1,0 +1,129 @@
+[
+  {
+    "scenario": "Create valid certification record",
+    "Certificate or Award": "MCNE",
+    "Certified from": "Microsoft",
+    "Year": "2020"
+  },
+  {
+    "scenario": "Create invalid certification record",
+    "Certificate or Award": "3456@34",
+    "Certified from": "Microsoft",
+    "Year": "2020"
+  },
+  {
+    "scenario": "Create certification record with blank certification name",
+    "Certificate or Award": "",
+    "Certified from": "Microsoft",
+    "Year": "2020"
+  },
+  {
+    "scenario": "Create certification record with blank certification from",
+    "Certificate or Award": "MCNE",
+    "Certified from": "",
+    "Year": "2020"
+  },
+  {
+    "scenario": "Create certification record with blank certification year",
+    "Certificate or Award": "MCNE",
+    "Certified from": "Microsoft",
+    "Year": ""
+  },
+  {
+    "scenario": "Create duplicate certification record",
+    "Certificate or Award": "MCNE",
+    "Certified from": "Microsoft",
+    "Year": "2020"
+  },
+  {
+    "scenario": "Edit certification record with valid data",
+    "createData": {
+      "Certificate or Award": "MCNE",
+      "Certified from": "Microsoft",
+      "Year": "2020"
+    },
+
+    "editData": {
+      "Certificate or Award": "CCNA",
+      "Certified from": "Cisco",
+      "Year": "2022"
+    }
+  },
+  {
+    "scenario": "Edit certification record with invalid data",
+    "createData": {
+      "Certificate or Award": "MCNE",
+      "Certified from": "Microsoft",
+      "Year": "2020"
+    },
+
+    "editData": {
+      "Certificate or Award": "1234@56",
+      "Certified from": "ABC",
+      "Year": "2022"
+    }
+  },
+  {
+    "scenario": "Edit record with blank certification name",
+    "createData": {
+      "Certificate or Award": "MCNE",
+      "Certified from": "Microsoft",
+      "Year": "2020"
+    },
+
+    "editData": {
+      "Certificate or Award": "",
+      "Certified from": "Cisco",
+      "Year": "2022"
+    }
+  },
+  {
+    "scenario": "Edit record with blank certified from",
+    "createData": {
+      "Certificate or Award": "MCNE",
+      "Certified from": "Microsoft",
+      "Year": "2020"
+    },
+
+    "editData": {
+      "Certificate or Award": "CCNA",
+      "Certified from": "",
+      "Year": "2022"
+    }
+  },
+  {
+    "scenario": "Edit record with blank certification year",
+    "createData": {
+      "Certificate or Award": "MCNE",
+      "Certified from": "Microsoft",
+      "Year": "2020"
+    },
+
+    "editData": {
+      "Certificate or Award": "CCNA",
+      "Certified from": "Cisco",
+      "Year": "Year"
+    }
+  },
+
+  {
+    "scenario": "Cancel changes to existing certification record",
+    "createData": {
+      "Certificate or Award": "MCNE",
+      "Certified from": "Microsoft",
+      "Year": "2020"
+    },
+
+    "editData": {
+      "Certificate or Award": "CCNA",
+      "Certified from": "Cisco",
+      "Year": "2024"
+    }
+  },
+  {
+    "scenario": "Delete certification record",
+    "Certificate or Award": "MCNE",
+    "Certified from": "Microsoft",
+    "Year": "2020"
+  }
+]
